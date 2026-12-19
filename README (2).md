@@ -1,5 +1,20 @@
 # An Experimental Evaluation of Machine Translation Quality in English–Persian Translation Using BLEU and chrF
 
+
+## Publication Status
+
+# Research Publications
+## 1. Design and Development of a Multilingual AI-Assisted Translation System with Terminology Management and Document Processing
+** Resource type
+Publication
+Publisher
+Zenodo
+Languages
+English
+- **Repository:** [AI Translation Assistance Flask](https://github.com/mohammadalifardi/AI-translation-assistance-flask)
+- **DOI:** https://doi.org/10.5281/zenodo.25415552
+
+
 ## Overview
 
 This research investigates the quality of machine-generated translations between English and Persian through an experimental evaluation using two automatic evaluation metrics: BLEU and chrF.
@@ -46,10 +61,13 @@ The experimental methodology consists of:
 
 This study provides an experimental examination of automatic evaluation methods for English–Persian machine translation, highlighting the application of BLEU and chrF in assessing translation quality.
 
-## Publication Status
 
-Independent unpublished research project. This work has not been presented as a peer-reviewed or formally published academic paper.
+## 2. An Experimental Evaluation of Machine Translation Quality in English–Persian Translation Using BLEU and chrF
 
+- **Publication Type:** Preprint
+- **DOI:** https://doi.org/YOUR-DOI
+
+**Author:** Mohammad Ali Fardi Anarjan
 ## Author
 
 Mohammad Ali Fardi Anarjan
