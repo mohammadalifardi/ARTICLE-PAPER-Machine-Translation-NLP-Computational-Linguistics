@@ -13,6 +13,8 @@ Languages
 English
 - **Repository:** [AI Translation Assistance Flask](https://github.com/mohammadalifardi/AI-translation-assistance-flask)
 - **DOI:** https://doi.org/10.5281/zenodo.25415552
+- DOI
+10.5281/zenodo.25415552
 
 
 ## Overview
